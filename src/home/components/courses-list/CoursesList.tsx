@@ -33,7 +33,6 @@ const CoursesList = () => {
   } = useCourseListSearch({
     pageSize: maxCourses,
     pageIndex: DEFAULT_PAGE_INDEX,
-    enableCourseSortingByStartDate: getConfig().ENABLE_COURSE_SORTING_BY_START_DATE || false,
   });
 
   const handleNavigateToCoursesPage = () => {
